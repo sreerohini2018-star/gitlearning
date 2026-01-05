@@ -11,3 +11,9 @@ command for adding staged files to local repository
 >git commit -m "commit message"
 command for listing all untracked files
 >git status
+command for adding remote repulsory
+>git remote add origin path
+command for checking added repulsory
+>git remote -v
+command to check branch
+>git branch 
